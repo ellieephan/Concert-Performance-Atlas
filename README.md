@@ -1,4 +1,4 @@
-# Concert performance atlas
+# Concert Performance Atlas
 
 **Where and when are performances concentrated in this log?**
 
@@ -27,6 +27,4 @@ For a macro-free query, paste [Summary.pq](Summary.pq) into a blank query’s Ad
 
 ## Project credit
 
-I used two PivotTables in the original assignment to summarize songs by region and weekday and the distribution of performances by month and year. This portfolio edition adds a state tile map and a filterable Excel report.
-
-Yen (Ellie) Phan • Individual Assignment 3
+I used two PivotTables in the original assignment to summarize songs by region and weekday and the distribution of performances by month and year. 
