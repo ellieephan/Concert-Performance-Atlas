@@ -4,9 +4,9 @@
 
 [Open the interactive dashboard](https://ellieephan.github.io/Concert-Performance-Atlas/) · [Download Excel](Dashboard.xlsx?raw=true) · [View summary data](summary.csv)
 
-[![On the road — 878 logged shows](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Concerts)
+[![On the road — 878 logged shows](overview.svg)](https://ellieephan.github.io/Concert-Performance-Atlas/)
 
-**[Explore all seven dashboards](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Concerts)** · Expand any comparison below to stay on GitHub.
+**[Filter the performance map](https://ellieephan.github.io/Concert-Performance-Atlas/)** · Expand any comparison below to stay on GitHub.
 
 <details>
 <summary><b>All</b> · 878 logged shows</summary>
